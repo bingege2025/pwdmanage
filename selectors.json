@@ -1,0 +1,12 @@
+{
+  "default": {
+    "custId": "#tenantCode, input[name='tenantCode'], input[placeholder*='客户号']", 
+    "userId": "#username, input[name='username'], input[placeholder*='用户编号']",
+    "password": "input[type='password'], #password"
+  },
+  "gts1.spdb.com.cn": {
+    "custId": "#specific_cust_id",
+    "userId": "#specific_user_id",
+    "password": "#specific_password"
+  }
+}
